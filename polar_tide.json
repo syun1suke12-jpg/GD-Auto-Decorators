@@ -1,0 +1,49 @@
+{
+  "format": "gd-auto-decorator-theme-v1",
+  "id": "polar_tide",
+  "name": "POLAR TIDE",
+  "palette": [
+    "#061C38",
+    "#0B5C86",
+    "#4ACBEA",
+    "#B9F5FF",
+    "#E9FFFF"
+  ],
+  "modules": [
+    {
+      "id": "ice_cliffs",
+      "collision": false,
+      "layer": "background_or_detail"
+    },
+    {
+      "id": "glacier_layers",
+      "collision": false,
+      "layer": "background_or_detail"
+    },
+    {
+      "id": "frozen_crystals",
+      "collision": false,
+      "layer": "background_or_detail"
+    },
+    {
+      "id": "underwater_rays",
+      "collision": false,
+      "layer": "background_or_detail"
+    },
+    {
+      "id": "wave_ribbons",
+      "collision": false,
+      "layer": "background_or_detail"
+    }
+  ],
+  "strength": {
+    "low": 0.3,
+    "medium": 0.6,
+    "extreme": 0.9
+  },
+  "rules": {
+    "preserve_existing_objects": true,
+    "preserve_floor": true,
+    "preserve_portals": true
+  }
+}

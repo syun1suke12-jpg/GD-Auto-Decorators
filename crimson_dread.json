@@ -1,0 +1,49 @@
+{
+  "format": "gd-auto-decorator-theme-v1",
+  "id": "crimson_dread",
+  "name": "CRIMSON DREAD",
+  "palette": [
+    "#090609",
+    "#25070D",
+    "#690D19",
+    "#B51D2A",
+    "#5B5360"
+  ],
+  "modules": [
+    {
+      "id": "dark_cathedral",
+      "collision": false,
+      "layer": "background_or_detail"
+    },
+    {
+      "id": "crimson_rim_lights",
+      "collision": false,
+      "layer": "background_or_detail"
+    },
+    {
+      "id": "iron_spines",
+      "collision": false,
+      "layer": "background_or_detail"
+    },
+    {
+      "id": "red_fog",
+      "collision": false,
+      "layer": "background_or_detail"
+    },
+    {
+      "id": "fractured_panels",
+      "collision": false,
+      "layer": "background_or_detail"
+    }
+  ],
+  "strength": {
+    "low": 0.3,
+    "medium": 0.6,
+    "extreme": 0.9
+  },
+  "rules": {
+    "preserve_existing_objects": true,
+    "preserve_floor": true,
+    "preserve_portals": true
+  }
+}

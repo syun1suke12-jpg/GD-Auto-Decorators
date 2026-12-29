@@ -1,0 +1,49 @@
+{
+  "format": "gd-auto-decorator-theme-v1",
+  "id": "bloodcrypt",
+  "name": "BLOODCRYPT",
+  "palette": [
+    "#080608",
+    "#241018",
+    "#641321",
+    "#A51E2B",
+    "#D65A62"
+  ],
+  "modules": [
+    {
+      "id": "skull_emblems",
+      "collision": false,
+      "layer": "background_or_detail"
+    },
+    {
+      "id": "crypt_arches",
+      "collision": false,
+      "layer": "background_or_detail"
+    },
+    {
+      "id": "bone_pillars",
+      "collision": false,
+      "layer": "background_or_detail"
+    },
+    {
+      "id": "abstract_red_stains",
+      "collision": false,
+      "layer": "background_or_detail"
+    },
+    {
+      "id": "candle_glows",
+      "collision": false,
+      "layer": "background_or_detail"
+    }
+  ],
+  "strength": {
+    "low": 0.3,
+    "medium": 0.6,
+    "extreme": 0.9
+  },
+  "rules": {
+    "preserve_existing_objects": true,
+    "preserve_floor": true,
+    "preserve_portals": true
+  }
+}

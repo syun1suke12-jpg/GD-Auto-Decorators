@@ -1,0 +1,43 @@
+{
+  "format": "gd-auto-decorator-theme-v1",
+  "id": "neon_circuit",
+  "name": "NEON CIRCUIT",
+  "palette": [
+    "#39E7FF",
+    "#FF55C8",
+    "#8B6CFF",
+    "#10162D"
+  ],
+  "modules": [
+    {
+      "id": "circuit_lines",
+      "collision": false,
+      "layer": "background_or_detail"
+    },
+    {
+      "id": "glow_nodes",
+      "collision": false,
+      "layer": "background_or_detail"
+    },
+    {
+      "id": "glass_panels",
+      "collision": false,
+      "layer": "background_or_detail"
+    },
+    {
+      "id": "light_particles",
+      "collision": false,
+      "layer": "background_or_detail"
+    }
+  ],
+  "strength": {
+    "low": 0.3,
+    "medium": 0.6,
+    "extreme": 0.9
+  },
+  "rules": {
+    "preserve_existing_objects": true,
+    "preserve_floor": true,
+    "preserve_portals": true
+  }
+}

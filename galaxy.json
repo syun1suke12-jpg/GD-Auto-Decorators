@@ -1,0 +1,44 @@
+{
+  "format": "gd-auto-decorator-theme-v1",
+  "id": "galaxy",
+  "name": "GALAXY",
+  "palette": [
+    "#17113D",
+    "#5938A8",
+    "#A56BFF",
+    "#5DEBFF",
+    "#F6D9FF"
+  ],
+  "modules": [
+    {
+      "id": "nebula_layers",
+      "collision": false,
+      "layer": "background_or_detail"
+    },
+    {
+      "id": "star_clusters",
+      "collision": false,
+      "layer": "background_or_detail"
+    },
+    {
+      "id": "planet_shapes",
+      "collision": false,
+      "layer": "background_or_detail"
+    },
+    {
+      "id": "orbit_rings",
+      "collision": false,
+      "layer": "background_or_detail"
+    }
+  ],
+  "strength": {
+    "low": 0.3,
+    "medium": 0.6,
+    "extreme": 0.9
+  },
+  "rules": {
+    "preserve_existing_objects": true,
+    "preserve_floor": true,
+    "preserve_portals": true
+  }
+}

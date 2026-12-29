@@ -1,0 +1,44 @@
+{
+  "format": "gd-auto-decorator-theme-v1",
+  "id": "celestial",
+  "name": "CELESTIAL",
+  "palette": [
+    "#FFF5D6",
+    "#D7F2FF",
+    "#A8BFFF",
+    "#FFFFFF",
+    "#E8C8FF"
+  ],
+  "modules": [
+    {
+      "id": "cloud_banks",
+      "collision": false,
+      "layer": "background_or_detail"
+    },
+    {
+      "id": "light_shafts",
+      "collision": false,
+      "layer": "background_or_detail"
+    },
+    {
+      "id": "floating_arches",
+      "collision": false,
+      "layer": "background_or_detail"
+    },
+    {
+      "id": "moon_halo",
+      "collision": false,
+      "layer": "background_or_detail"
+    }
+  ],
+  "strength": {
+    "low": 0.3,
+    "medium": 0.6,
+    "extreme": 0.9
+  },
+  "rules": {
+    "preserve_existing_objects": true,
+    "preserve_floor": true,
+    "preserve_portals": true
+  }
+}
